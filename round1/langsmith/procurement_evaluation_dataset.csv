@@ -1,0 +1,4 @@
+po_id,severity,delay_days,stockout_days,supplier_risk
+1,Medium,2,0,Insufficient Data
+2,Low,0,0,Insufficient Data
+5,High,18,14,Insufficient Data
