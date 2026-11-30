@@ -31,7 +31,28 @@ These figures demonstrate analytical feasibility, not actual industry rates or l
 
 ## Proposed business response
 
-Combine deterministic procurement calculations with AI-generated explanations and suggested actions. Procurement managers receive a prioritised, evidence-based report and retain approval authority. Start with one team, ten users and read-only ERP access in a future pilot; no particular ERP is assumed to be installed at OBI. Validate investigation time, severity accuracy, adoption and data quality before scaling. The five-minute net time saving per report is an unvalidated planning target, not a research finding.
+Combine deterministic procurement calculations with AI-generated explanations and suggested actions. The Round 2 solution will incorporate historical supplier performance, classify purchase order exception severity and provide evidence-based recommendations. Procurement managers retain final approval authority.
+
+Start with one team, ten users and read-only ERP access in a future pilot; no particular ERP is assumed to be installed at OBI. Validate investigation time, severity accuracy, adoption and data quality before scaling. The five-minute net time saving per report is an unvalidated planning target, not a research finding.
+
+## Planned Primary Research — Round 2
+
+Following the instructor's feedback, an interview with a procurement professional from OBI is planned to validate the identified business challenges and potential benefits of the proposed AI solution.
+
+The interview will focus on:
+
+- Current procurement processes and operational challenges.
+- Identification and prioritisation of delivery exceptions.
+- Average investigation time per delayed purchase order.
+- Purchase order volumes and manual workload.
+- Existing ERP capabilities and potential functionality gaps.
+- Expected AI benefits, adoption requirements and risks.
+
+The findings will be collected and analysed in Round 2 to refine business requirements, MVP functionality, report volume assumptions and ROI estimates.
+
+**Status:** Interview feedback pending. No findings or company-specific conclusions are assumed. Responses will be anonymised and documented with the participant's permission. Confidential business information will not be published.
+
+
 
 ## Sources
 

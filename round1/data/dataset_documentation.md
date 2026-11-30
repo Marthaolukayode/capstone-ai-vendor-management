@@ -49,6 +49,10 @@ Relationships:
 - Currency is unspecified; monetary figures must not be labelled as euros without an explicit scenario assumption.
 - Results demonstrate feasibility, not real-world predictive accuracy or realised ROI.
 
-## Preparation plan
+## Data preparation — Completed
 
-Preserve original CSVs in `data/raw/`. Use Python and pandas to validate relationships, join the three tables, derive exception indicators and delivery dates, and export an analysis-ready CSV to `data/processed/`. Preparation and export are pending.
+The original CSV files are preserved in `data/raw/`. Python and pandas were used to validate data quality and relationships, join the three tables, calculate exception indicators and derive delivery dates.
+
+The processed dataset contains 840 purchase orders and is saved as `data/processed/procurement_analysis.csv`. It supports the Tableau dashboard, n8n workflow and LangSmith evaluation.
+
+Data preparation and export are completed.

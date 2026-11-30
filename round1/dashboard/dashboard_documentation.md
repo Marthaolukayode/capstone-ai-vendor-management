@@ -1,18 +1,18 @@
 # Procurement Performance & Supplier Risk Dashboard
 
 ## Purpose
-Support procurement managers in identifying delivery exceptions, supplier performance issues and stockout exposure for a fictional large DIY retailer inspired by OBI.
+Support procurement managers in identifying delivery exceptions, supplier performance issues and potential stockout exposure for a fictional large DIY retailer inspired by OBI. The dashboard combines procurement performance indicators with AI decision-support insights and recommended management actions.
 
 ## Access
 [Published Tableau Public dashboard](https://public.tableau.com/app/profile/martha.olukayode/viz/ProcurementPerformanceSupplierRiskDashboard/ProcurementRiskDashboard)
 
-Open the published link in a browser. The top two rows contain seven KPIs, followed by supplier comparisons and a monthly delivery trend. Hover over chart marks to inspect values.
+The top two rows contain seven KPIs, followed by supplier comparisons, a monthly delivery trend and an AI Insights & Recommended Actions section. Hover over chart marks to inspect values.
 
 ## Data source
 - [Supply Chain Dataset — Purchase Orders, Lead Times and Stockouts](https://databasesample.com/datasets/supply-chain-dataset-purchase-orders-lead-times-and-stockouts)
 - Prepared source: `round1/data/processed/procurement_analysis.csv`.
 - Synthetic historical data: 840 purchase orders, 12 suppliers, 2025. Not actual OBI operational data.
-- Tableau extract: 840 rows and 33 fields, as shown in the data source view.
+- Tableau extract: 840 rows and 33 fields.
 
 ## KPI definitions and rationale
 
@@ -23,23 +23,83 @@ Open the published link in a browser. The top two rows contain seven KPIs, follo
 | Delayed Orders | 672 | Distinct orders flagged as delayed; quantifies exceptions. |
 | Late Delivery Rate | 80% | Delayed orders / total orders; measures delivery reliability. |
 | On-Time Delivery Rate | 20% | 1 minus late delivery rate; complements reliability assessment. |
-| Stockout-Affected Orders | 260 | Distinct orders flagged as having stockouts; indicates affected transactions. |
+| Stockout-Affected Orders | 260 | Distinct orders with calculated stockout exposure; identifies potentially affected transactions. |
 | Total Stockout Days | 2,517 | Sum of calculated stockout days across orders; indicates cumulative exposure, not distinct calendar days. |
 
 Rate calculations assume one record per purchase order in the prepared dataset.
 
 ## Visualisations and findings
-- **Late Delivery Rate by Supplier:** descending horizontal bar chart; Doyle Group has the highest observed rate (94.4%).
-- **Stockout Days by Supplier:** descending horizontal bar chart; Vandervort - Ankunding has the highest calculated total (617 days).
-- **Monthly Delivery Performance:** line chart of late delivery rates grouped by order month; March has the highest observed rate (93.0%).
 
-These views help prioritise supplier investigations and provide context for the AI procurement exception assistant. They do not establish the causes of delays.
+- **Late Delivery Rate by Supplier:** Doyle Group has the highest observed rate (94.4%).
+- **Stockout Days by Supplier:** Vandervort - Ankunding has the highest calculated total (617 days).
+- **Monthly Delivery Performance:** March has the highest observed late delivery rate (93.0%).
+
+These findings help procurement managers prioritise supplier investigations and provide context for the AI procurement exception assistant. They do not establish the causes of delays.
+
+## AI Insights & Recommended Actions
+
+Following Round 1 instructor feedback, the dashboard was enhanced to communicate the AI solution's preliminary results, recommended management actions and expected business value.
+
+### POC evaluation results
+
+| Metric | Result |
+|---|---:|
+| Correct severity classifications | 3/3 |
+| Average analysis time | 10.75 seconds |
+
+### Recommended management actions
+
+| Exception severity | Recommended action |
+|---|---|
+| High | Prioritise orders with potential stockout exposure. |
+| Medium | Investigate delivery delays and monitor supplier performance. |
+| Low | Continue routine monitoring. |
+
+### Expected business value
+
+- Faster investigation of procurement exceptions.
+- Consistent prioritisation of delivery risks.
+- Reduced manual workload.
+- Improved management decision support.
+
+The AI Insights section presents static POC evaluation results and recommended actions rather than live AI-generated analysis. All procurement decisions remain subject to human review and approval.
+
+## Round 2 Business Validation
+
+An interview with a procurement professional from OBI is planned to explore:
+
+- Existing procurement processes and operational challenges.
+- Current approaches to delivery exceptions and supplier risk management.
+- Reporting requirements and decision-making processes.
+- Potential opportunities and barriers to AI adoption.
+
+Interview feedback will be collected and analysed in Round 2 to validate business assumptions, refine dashboard metrics, improve AI recommendations and support MVP development.
+
+The interview findings are pending. No confidential company information or personal data will be included in the project documentation.
 
 ## Limitations
-Historical synthetic data cannot establish actual retailer performance, future delays, live inventory availability or realised losses. Stockout days are modelled from delivery delays and safety cover, rather than independently observed inventory events. The dashboard is descriptive decision support; the AI workflow is a separate component.
+
+- Historical synthetic data cannot establish actual retailer performance, future delays, live inventory availability or realised losses.
+- Stockout days are modelled from delivery delays and safety cover rather than independently observed inventory events.
+- The initial LangSmith evaluation used three previously tested purchase orders, not an independent unseen test dataset.
+- Expected business benefits require pilot validation.
+- The dashboard provides descriptive decision support, while the AI workflow operates as a separate component.
+
+A larger unseen evaluation dataset will be introduced in Round 2.
 
 ## Evidence and reproducibility
-- Published link above; publication confirmed by the project author.
-- Store the downloaded Tableau packaged workbook (.twbx) in `round1/dashboard/` and a full dashboard screenshot in `round1/dashboard/screenshots/`.
-- Open the packaged workbook in Tableau to inspect worksheets and calculations. If prompted for the source CSV, reconnect to the prepared file listed above.
-- Results documented from the dashboard and worksheet screenshots; independent rendering of the published interactive page was unavailable during documentation.
+
+- Published Tableau Public dashboard: link provided above.
+- Updated Tableau packaged workbook (.twbx): stored in `round1/dashboard/`.
+- Dashboard screenshots: stored in `round1/dashboard/screenshots/`.
+- Open the packaged workbook in Tableau to inspect worksheets and calculations. If prompted for the source CSV, reconnect to the prepared dataset.
+- The updated published layout was visually verified by the project author.
+
+### Procurement Performance and Supplier Risk
+
+![Procurement Dashboard](screenshots/01_procurement_dashboard.png)
+
+### Monthly Delivery Performance and AI Insights
+
+![AI Insights and Recommended Actions](screenshots/02_ai_insights_dashboard.png)
+

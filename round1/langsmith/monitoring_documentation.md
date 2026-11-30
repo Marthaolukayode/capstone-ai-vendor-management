@@ -57,7 +57,7 @@ Experiment: `procurement-poc-baseline-a43c5a95`
 - Recommendations require human review and approval.
 - EU hosting alone does not establish GDPR compliance. Credentials must remain outside version control.
 
-Round 2 should expand the evaluation dataset, validate numerical claims and unsupported statements, and introduce deterministic output checks.
+Following instructor feedback, the evaluation was expanded to 30 held-out purchase orders. Round 2 will focus on deterministic severity classification, numerical accuracy, unsupported statements and structured output validation.
 
 ## 6. Evidence
 
@@ -65,3 +65,60 @@ Round 2 should expand the evaluation dataset, validate numerical claims and unsu
 - [Complete PO5 trace](evidence/02_complete_trace_PO5.png)
 - [Evaluation dataset](evidence/03_evaluation_dataset.png)
 - [Experiment results](evidence/04_evaluation_experiment_results.png)
+
+## 7. Expanded Evaluation Following Instructor Feedback
+
+A balanced held-out dataset of 30 synthetic purchase orders was created, excluding known development cases PO1, PO2 and PO5. Ten records were selected per severity category using a fixed random seed.
+
+The original prompt, model and evaluation logic were retained to ensure comparability.
+
+Experiment: `procurement-poc-unseen-66c8c794`
+
+### Evaluation results
+
+| Metric | Result |
+|---|---:|
+| Completed executions | 30/30 |
+| Correct classifications | 29/30 |
+| Severity accuracy | 96.67% |
+| High severity accuracy | 100% (10/10) |
+| Medium severity accuracy | 90% (9/10) |
+| Low severity accuracy | 100% (10/10) |
+| Median latency (P50) | 11.59 seconds |
+| Total tokens | 59,240 |
+| Input tokens | 36,656 |
+| Output tokens | 22,584 |
+| Average tokens per report | 1,974.67 |
+| Estimated uncached model cost | USD 0.01905 |
+
+The expanded evaluation exceeded the proposed severity accuracy target of 95%. Model cost was calculated using the pricing assumptions documented in the cost analysis. Actual billed cost was not verified.
+
+### Error analysis
+
+Purchase Order 147 was incorrectly classified as Low instead of Medium despite the model correctly identifying a one-day delivery delay and zero calculated stockout days.
+
+Manual inspection confirmed an AI classification error rather than an evaluator extraction error. The original evaluation results were preserved without modifying the prompt or evaluator.
+
+### Round 2 improvements
+
+- Calculate exception severity deterministically using Python.
+- Use the LLM for explanations and actionable recommendations.
+- Introduce structured output validation.
+- Incorporate historical supplier performance.
+- Validate numerical claims and unsupported statements.
+- Evaluate the improved MVP using a fresh held-out dataset.
+
+### Limitations
+
+The expanded evaluation uses synthetic records from the existing dataset. It measures severity classification accuracy only, not overall report accuracy, business effectiveness or production readiness.
+
+### Reproducibility and evidence
+
+- [Dataset preparation script](../scripts/prepare_unseen_evaluation.py)
+- [Unseen evaluation script](../scripts/evaluate_unseen_procurement.py)
+- [Unseen evaluation dataset](procurement_unseen_evaluation_dataset.csv)
+- [Exported evaluation results](procurement_unseen_evaluation_results.csv)
+- [LangSmith experiment](https://eu.smith.langchain.com/o/952ed9c6-1639-42b2-8b55-52bbbf718e59/datasets/c7c09ed6-e634-4ee2-b1b8-c0f0ad779215/compare?selectedSessions=1d37ac4a-db80-4aec-a79e-2fa797356837) (workspace access may be required).
+- [Unseen evaluation results — Part 1](evidence/05_unseen_evaluation_results_part1.png)
+- [Unseen evaluation results — Part 2](evidence/06_unseen_evaluation_results_part2.png)
+- [PO147 classification error](evidence/07_severity_classification_error_PO147.png)

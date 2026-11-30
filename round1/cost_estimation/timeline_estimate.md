@@ -2,7 +2,7 @@
 
 ## Scope and planning assumptions
 
-A 12-week implementation programme, including a controlled pilot, for a fictional large DIY retailer inspired by OBI.” This avoids suggesting that the pilot itself lasts 12 weeks.
+A 12-week implementation programme, including a controlled pilot, for a fictional large DIY retailer inspired by OBI. Scope: one procurement team, 10 users, one read-only ERP interface and human-approved recommendations. The existing synthetic-data POC is the starting point, not a production system.
 
 ## Implementation roadmap
 
