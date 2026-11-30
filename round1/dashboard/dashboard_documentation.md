@@ -44,8 +44,12 @@ Following Round 1 instructor feedback, the dashboard was enhanced to communicate
 
 | Metric | Result |
 |---|---:|
-| Correct severity classifications | 3/3 |
-| Average analysis time | 10.75 seconds |
+| Evaluated purchase orders | 30 |
+| Correct severity classifications | 29/30 |
+| Severity accuracy | 96.67% |
+| Median analysis time (P50) | 11.59 seconds |
+
+The reported latency was measured during the Python-based LangSmith evaluation, not the end-to-end n8n workflow.
 
 ### Recommended management actions
 
@@ -81,11 +85,12 @@ The interview findings are pending. No confidential company information or perso
 
 - Historical synthetic data cannot establish actual retailer performance, future delays, live inventory availability or realised losses.
 - Stockout days are modelled from delivery delays and safety cover rather than independently observed inventory events.
-- The initial LangSmith evaluation used three previously tested purchase orders, not an independent unseen test dataset.
+- The expanded LangSmith evaluation achieved 96.67% severity accuracy across 30 held-out synthetic purchase orders. One classification error was identified and documented.
+- The evaluation measures severity classification only, not overall report accuracy or production readiness.
 - Expected business benefits require pilot validation.
 - The dashboard provides descriptive decision support, while the AI workflow operates as a separate component.
 
-A larger unseen evaluation dataset will be introduced in Round 2.
+Round 2 will introduce deterministic severity classification, structured output validation and further independent testing of the improved MVP.
 
 ## Evidence and reproducibility
 
