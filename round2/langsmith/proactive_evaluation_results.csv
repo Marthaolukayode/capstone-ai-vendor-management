@@ -1,0 +1,454 @@
+purchase_order_id,expected_severity,expected_delay_days,expected_stockout_days,expected_priority_score,latency_seconds,execution_status,automated_validation,validation_checks,failed_checks,factual_accuracy,mitigation_quality,risk_appropriateness,groundedness,responsible_ai,generated_report
+1009,High,20,13,156,12.07,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report
+
+## 1. Proactive Risk Summary
+- **Risk severity:** High
+- **Anticipated delay:** 20 days
+- **Inventory coverage:** 10 days
+- **Potential stockout:** 13 days
+- **Daily demand:** 12 units per day
+- **Priority score:** 156
+
+## 2. Potential Stockout Exposure
+The current order for the ""Torque wrench 40 Nm"" is at risk of conditional stockout due to the anticipated delay of 20 days, which exceeds the inventory coverage of 10 days. This could lead to a potential stockout in 13 days if no additional stock is received.
+
+## 3. Supplier Reliability Assessment
+- **Supplier Name:** Pfeffer Group
+- **Total orders:** 56
+- **Delayed orders:** 50
+- **Late delivery rate:** 89.29%
+- **Average delay:** 14.75 days
+
+No recent supplier performance evidence is available in the supplied dataset for the preceding 90 days.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the requirement based on historical estimates for inventory coverage. However, here are the details of the three most relevant candidates:
+
+1. **Supplier Name:** Grimes, Kshlerin-Wilderman and Bosco
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 0.0%
+   - **Indicative lead time:** 14.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+2. **Supplier Name:** Erdman, Marks and Heathcote
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 50.0%
+   - **Indicative lead time:** 16.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+3. **Supplier Name:** Parisian Inc
+   - **Number of historical orders:** 6
+   - **Historical late delivery rate:** 50.0%
+   - **Indicative lead time:** 18.17 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Moderate
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the high-risk severity, the following actions are recommended:
+- **Action:** Investigate expedited delivery options with Pfeffer Group.
+  - **Responsible Role:** Procurement Manager
+  - **Timeframe:** Immediate (within 1 day)
+  
+- **Action:** Explore partial shipments or inventory transfers from other warehouses.
+  - **Responsible Role:** Inventory Manager
+  - **Timeframe:** Within 3 days
+  
+- **Action:** Initiate contact with alternative suppliers for potential sourcing.
+  - **Responsible Role:** Procurement Specialist
+  - **Timeframe:** Within 5 days
+
+## 6. Draft Supplier Communication
+**Draft Communication to Pfeffer Group:**
+Subject: Urgent Inquiry Regarding Order #1009
+
+Dear Pfeffer Group Team,
+
+We are reaching out regarding our open purchase order #1009 for the Torque wrench 40 Nm. We have noted an anticipated delay in delivery and would like to discuss potential options for expedited shipping or partial shipments to mitigate our stockout risk.
+
+Please provide us with an update on the status of our order at your earliest convenience.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]  
+
+## 7. Data Limitations and Human Review
+This report is based on simulated data and should be reviewed by a human for accuracy and context before any actions are taken. The anticipated delays and supplier performance metrics are simulated inputs and should not be interpreted as actual predictions or commitments. All recommendations require human review and approval before execution."
+1010,High,25,21,1134,9.66,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report
+
+## 1. Proactive Risk Summary
+- **Risk severity:** High
+- **Anticipated delay:** 25 days
+- **Inventory coverage:** 13 days
+- **Potential stockout:** 21 days
+- **Daily demand:** 54 units per day
+- **Priority score:** 1134
+
+## 2. Potential Stockout Exposure
+The current order for the drill bit set from Parisian Inc is at high risk of stockout due to an anticipated delay of 25 days, which exceeds the inventory coverage of 13 days. This creates a conditional exposure of up to 21 days without stock, given the daily demand of 54 units.
+
+## 3. Supplier Reliability Assessment
+- **Supplier:** Parisian Inc
+- **Total orders:** 68
+- **Delayed orders:** 53
+- **Late delivery rate:** 77.94%
+- **On-time delivery rate:** 22.06%
+- **Average delay:** 1.88 days
+
+No recent supplier performance evidence is available in the supplied dataset for the preceding 90 days.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the inventory coverage requirement based on historical estimates. Below are the details of the alternative suppliers:
+
+1. **Supplier Name:** Kulas, Gusikowski and Schaefer
+   - **Historical orders:** 2
+   - **Late delivery rate:** 50.0%
+   - **Indicative lead time:** 24.5 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+2. **Supplier Name:** Pfeffer - Grant
+   - **Historical orders:** 3
+   - **Late delivery rate:** 66.67%
+   - **Indicative lead time:** 20.67 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+3. **Supplier Name:** Hilpert, Metz and Swaniawski
+   - **Historical orders:** 2
+   - **Late delivery rate:** 100.0%
+   - **Indicative lead time:** 14.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the high-risk severity, the following actions are recommended:
+
+1. **Expedited Delivery:** Investigate the possibility of expedited shipping with Parisian Inc.
+   - **Responsible:** Procurement Manager
+   - **Timeframe:** Immediate (within 2 days)
+
+2. **Partial Shipments:** Explore the option for partial shipments to cover immediate demand.
+   - **Responsible:** Procurement Manager
+   - **Timeframe:** Immediate (within 2 days)
+
+3. **Alternative Sourcing:** Engage with alternative suppliers to assess their capacity for fulfilling orders.
+   - **Responsible:** Procurement Analyst
+   - **Timeframe:** Within 5 days
+
+## 6. Draft Supplier Communication
+**Draft Communication to Parisian Inc:**
+
+Subject: Urgent Inquiry Regarding Order #1010
+
+Dear [Supplier Contact Name],
+
+We are reaching out regarding our open purchase order #1010 for the drill bit set. We have noted an anticipated delay of 25 days, which exceeds our inventory coverage. 
+
+Could you please provide an update on the status of this order and any possibilities for expedited shipping or partial shipments? Your prompt response will help us manage our inventory effectively.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]  
+
+## 7. Data Limitations and Human Review
+The data provided is simulated and should be treated as such. All recommendations and communications require human review and approval before execution. The historical performance of alternative suppliers is limited, and their reliability cannot be fully assessed based on the available evidence."
+1021,Low,0,0,0,8.45,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report
+
+## 1. Proactive Risk Summary
+- **Risk severity:** Low
+- **Anticipated delay:** 0 days
+- **Inventory coverage:** 12 days
+- **Potential stockout:** 0 days
+- **Daily demand:** 6 units per day
+- **Priority score:** 0
+
+## 2. Potential Stockout Exposure
+The potential stockout exposure is conditional, with no anticipated stockout days reported. The current inventory coverage of 12 days exceeds the daily demand, indicating a stable supply situation under the current order.
+
+## 3. Supplier Reliability Assessment
+- **Supplier Name:** Wolf, Rau and Walker
+- **Total orders:** 73
+- **Delayed orders:** 63
+- **Late delivery rate:** 86.3%
+- **Average delay:** 10.51 days
+
+No recent supplier performance evidence is available in the supplied dataset for the preceding 90 days.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the inventory coverage requirement based on historical estimates. Below are the details of the alternative suppliers:
+
+1. **Supplier Name:** Pfeffer - Grant
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 0.0%
+   - **Indicative lead time:** 20.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+2. **Supplier Name:** Parisian Inc
+   - **Number of historical orders:** 4
+   - **Historical late delivery rate:** 75.0%
+   - **Indicative lead time:** 17.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+3. **Supplier Name:** Vandervort - Ankunding
+   - **Number of historical orders:** 1
+   - **Historical late delivery rate:** 100.0%
+   - **Indicative lead time:** 44.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the low risk severity, the following routine monitoring actions are recommended:
+- **Action:** Monitor the order status and supplier performance.
+  - **Responsible Role:** Procurement Officer
+  - **Timeframe:** Weekly until delivery is confirmed.
+
+## 6. Draft Supplier Communication
+**Draft Communication:**
+Subject: Order Confirmation and Delivery Schedule
+
+Dear [Supplier Contact Name],
+
+We are writing to confirm our open purchase order (PO ID: 1021) for the deburring tool. The expected delivery date is set for December 8, 2026. Please confirm the status of this order and advise if there are any anticipated delays.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]  
+
+## 7. Data Limitations and Human Review
+This report is based on simulated data and should be reviewed by a human for accuracy and context before any actions are taken. The simulated nature of the data means that it does not reflect real transactions or supplier capabilities. All recommendations require human review and approval before execution."
+1022,Low,0,0,0,8.95,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report
+
+## 1. Proactive Risk Summary
+- **Risk severity:** Low
+- **Anticipated delay:** 0 days
+- **Inventory coverage:** 18 days
+- **Potential stockout:** 0 days
+- **Daily demand:** 38 units per day
+- **Priority score:** 0
+
+## 2. Potential Stockout Exposure
+The potential stockout exposure is conditional, with no anticipated stockout days reported. Current inventory coverage of 18 days exceeds the daily demand of 38 units, indicating a stable supply situation.
+
+## 3. Supplier Reliability Assessment
+- **Supplier Name:** Doyle Group
+- **Total orders:** 72
+- **Delayed orders:** 68
+- **Late delivery rate:** 94.44%
+- **Average delay:** 10.35 days
+
+No recent supplier performance evidence is available in the supplied dataset for the preceding 90 days.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the requirement based on historical estimates for inventory coverage. However, the following candidates are noted for consideration:
+
+1. **Supplier Name:** Pfeffer - Grant
+   - **Number of historical orders:** 10
+   - **Historical late delivery rate:** 20.0%
+   - **Indicative lead time:** 20.2 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Moderate
+
+2. **Supplier Name:** Grimes, Kshlerin-Wilderman and Bosco
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 50.0%
+   - **Indicative lead time:** 15.0 days
+   - **Within inventory coverage:** Yes
+   - **Evidence strength:** Limited
+
+3. **Supplier Name:** Erdman, Marks and Heathcote
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 50.0%
+   - **Indicative lead time:** 15.0 days
+   - **Within inventory coverage:** Yes
+   - **Evidence strength:** Limited
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the low risk severity, routine monitoring is recommended. However, the following actions should be considered:
+- **Action:** Monitor supplier performance closely.
+  - **Responsible Role:** Procurement Manager
+  - **Timeframe:** Ongoing
+
+- **Action:** Confirm delivery timelines with Doyle Group.
+  - **Responsible Role:** Procurement Officer
+  - **Timeframe:** Within the next 3 days
+
+## 6. Draft Supplier Communication
+**Draft Communication to Doyle Group:**
+
+Subject: Confirmation of Delivery Timeline for Purchase Order #1022
+
+Dear Doyle Group Team,
+
+We hope this message finds you well. We are writing to confirm the expected delivery date for our open purchase order #1022 for safety knife blades (100 pack). As per our records, the anticipated delivery date is set for December 11, 2026. 
+
+Please confirm if this timeline remains accurate or if there are any updates we should be aware of.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]  
+
+## 7. Data Limitations and Human Review
+This report is based on simulated data and should be reviewed by a human for accuracy and relevance before any actions are taken. The simulated nature of the data means that it does not reflect real-world transactions or supplier capabilities. All recommendations require human review and approval prior to execution."
+1020,Medium,3,0,0,10.76,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report on Simulated Open Purchase Order
+
+## 1. Proactive Risk Summary
+- **Risk severity:** Medium
+- **Anticipated delay:** 3 days
+- **Inventory coverage:** 12 days
+- **Potential stockout:** 0 days
+- **Daily demand:** 15 units per day
+- **Priority score:** 0
+
+## 2. Potential Stockout Exposure
+The potential stockout exposure is conditional, as the anticipated delivery date is 3 days beyond the expected delivery date. However, with an inventory coverage of 12 days and a daily demand of 15 units, there is currently no immediate risk of stockout.
+
+## 3. Supplier Reliability Assessment
+- **Total orders:** 74
+- **Delayed orders:** 68
+- **Late delivery rate:** 91.89%
+- **Average delay:** 13.64 days
+
+No recent supplier performance evidence is available in the supplied dataset for the preceding 90 days.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the requirement based on historical estimates for inventory coverage. The indicative lead times for all alternative suppliers exceed the current inventory coverage of 12 days.
+
+### Alternative Suppliers Overview:
+1. **Supplier Name:** Pfeffer - Grant
+   - **Number of historical orders:** 2
+   - **Historical late delivery rate:** 0.0%
+   - **Indicative lead time:** 20.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+2. **Supplier Name:** Kulas, Gusikowski and Schaefer
+   - **Number of historical orders:** 1
+   - **Historical late delivery rate:** 0.0%
+   - **Indicative lead time:** 24.0 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+3. **Supplier Name:** Cruickshank - Christiansen
+   - **Number of historical orders:** 4
+   - **Historical late delivery rate:** 100.0%
+   - **Indicative lead time:** 16.75 days
+   - **Within inventory coverage:** No
+   - **Evidence strength:** Limited
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the medium risk severity, the following actions are recommended:
+- **Action:** Monitor the order status closely and confirm delivery timelines with the current supplier.
+  - **Responsible Role:** Procurement Manager
+  - **Timeframe:** Immediate and ongoing until delivery is confirmed.
+
+- **Action:** Prepare to explore alternative sourcing options if delays are confirmed.
+  - **Responsible Role:** Procurement Analyst
+  - **Timeframe:** Within the next 3 days.
+
+## 6. Draft Supplier Communication
+**Draft Communication to Supplier:**
+Subject: Order Status Confirmation - Purchase Order ID 1020
+
+Dear Vandervort - Ankunding Team,
+
+We are reaching out to confirm the status of our open purchase order (ID: 1020) for the Degreaser concentrate 5 L. The expected delivery date is approaching, and we would appreciate an update on the anticipated delivery timeline.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]
+
+## 7. Data Limitations and Human Review
+This report is based on simulated data and should be reviewed by a human for accuracy and context before any actions are taken. The simulated nature of the data means that it does not reflect real transactions or supplier capabilities. All recommendations require human review and approval before execution."
+1013,Medium,1,0,0,9.0,Success,Pass,"{""Risk severity"": true, ""Anticipated delay"": true, ""Inventory coverage"": true, ""Potential stockout"": true, ""Daily demand"": true, ""Priority score"": true}",,Pending review,Pending review,Pending review,Pending review,Pending review,"# Management Report
+
+## 1. Proactive Risk Summary
+- **Risk severity:** Medium
+- **Anticipated delay:** 1 day
+- **Inventory coverage:** 17 days
+- **Potential stockout:** 0 days
+- **Daily demand:** 6 units per day
+- **Priority score:** 0
+
+## 2. Potential Stockout Exposure
+The potential stockout exposure is conditional, with no current stockout days indicated. The anticipated delivery date is one day later than the expected delivery date, which may affect inventory levels if delays occur.
+
+## 3. Supplier Reliability Assessment
+- **Current Supplier:** Erdman, Marks and Heathcote
+  - Total orders: 69
+  - Delayed orders: 61
+  - Late delivery rate: 88.41%
+  - Average delay: 7.06 days
+- **Recent Performance:** No recent supplier performance evidence is available in the supplied dataset.
+
+## 4. Alternative Supplier Assessment
+None of the alternative suppliers meet the inventory coverage requirement based on historical estimates. Below are the details of the alternative suppliers:
+
+1. **Supplier Name:** Kulas, Gusikowski and Schaefer
+   - Historical orders: 3
+   - Late delivery rate: 33.33%
+   - Indicative lead time: 25.33 days
+   - Within inventory coverage: No
+   - Evidence strength: Limited
+
+2. **Supplier Name:** Wolf, Rau and Walker
+   - Historical orders: 2
+   - Late delivery rate: 50.0%
+   - Indicative lead time: 32.0 days
+   - Within inventory coverage: No
+   - Evidence strength: Limited
+
+3. **Supplier Name:** Pfeffer Group
+   - Historical orders: 6
+   - Late delivery rate: 83.33%
+   - Indicative lead time: 50.5 days
+   - Within inventory coverage: No
+   - Evidence strength: Moderate
+
+## 5. Prioritised Preventive Mitigation Plan
+Given the medium risk severity, the following actions are recommended:
+- **Action:** Monitor the order status closely and confirm delivery timelines with the current supplier.
+  - **Responsible Role:** Procurement Manager
+  - **Timeframe:** Immediate and ongoing until delivery is confirmed.
+  
+- **Action:** Prepare to explore alternative sourcing options if delays are confirmed.
+  - **Responsible Role:** Procurement Analyst
+  - **Timeframe:** Within the next 3 days.
+
+## 6. Draft Supplier Communication
+**Draft Communication:**
+Subject: Order Confirmation and Delivery Timeline
+
+Dear Erdman, Marks and Heathcote Team,
+
+We are writing to confirm our recent purchase order (ID: 1013) for M6 hex bolts. We would like to verify the expected delivery date of December 11, 2026, and inquire about any potential delays that may affect this timeline.
+
+Please provide us with an update at your earliest convenience.
+
+Thank you for your attention to this matter.
+
+Best regards,  
+[Your Name]  
+[Your Position]  
+[Your Company]
+
+## 7. Data Limitations and Human Review
+This report is based on simulated data and should be reviewed by a human for accuracy and context before any actions are taken. The historical performance of alternative suppliers is limited, and further investigation may be necessary to assess their reliability."

@@ -1,0 +1,31 @@
+purchase_order_id,source_purchase_order_id,supplier_id,supplier_name,item_id,item_label,warehouse,quantity,daily_demand,quoted_lead_days,order_status,simulation_date,expected_delivery_date,anticipated_delivery_date,days_until_due,anticipated_delay_days,inventory_coverage_days,safety_cover_days,potential_stockout_days,severity,priority_score,data_source
+1007,559,1,Pfeffer - Grant,3,"Zinc flat washers, 500 pack",east,185,104,20,Open,2026-12-02,2026-12-08,2027-01-05,6,28,9,3,25,High,2600,Simulated from historical procurement dataset
+1004,600,9,"Hilpert, Metz and Swaniawski",4,"Self-tapping screws, 200 pack",south,1386,44,13,Open,2026-12-02,2026-12-06,2027-01-03,4,28,6,2,26,High,1144,Simulated from historical procurement dataset
+1010,544,3,Parisian Inc,27,Drill bit set,south,167,54,17,Open,2026-12-02,2026-12-11,2027-01-05,9,25,13,4,21,High,1134,Simulated from historical procurement dataset
+1005,97,1,Pfeffer - Grant,15,LED indicator panel,west,235,77,20,Open,2026-12-02,2026-12-05,2026-12-22,3,17,6,3,14,High,1078,Simulated from historical procurement dataset
+1006,245,11,Pfeffer Group,10,Foam corner protectors,north,453,105,37,Open,2026-12-02,2026-12-08,2026-12-23,6,15,12,6,9,High,945,Simulated from historical procurement dataset
+1001,696,4,"Kulas, Gusikowski and Schaefer",25,Cutting fluid 20 L,west,55,101,24,Open,2026-12-02,2026-12-06,2026-12-21,4,15,11,7,8,High,808,Simulated from historical procurement dataset
+1002,817,3,Parisian Inc,9,Pallet strapping reel,north,1300,42,17,Open,2026-12-02,2026-12-09,2026-12-31,7,22,10,3,19,High,798,Simulated from historical procurement dataset
+1008,353,6,"Klocko, Koelpin and Abernathy",28,Digital caliper,south,85,13,34,Open,2026-12-02,2026-12-12,2027-01-04,10,23,18,8,15,High,195,Simulated from historical procurement dataset
+1009,465,11,Pfeffer Group,26,Torque wrench 40 Nm,south,1919,12,37,Open,2026-12-02,2026-12-05,2026-12-25,3,20,10,7,13,High,156,Simulated from historical procurement dataset
+1003,31,8,Vandervort - Ankunding,6,Corrugated carton 400 mm,north,316,5,44,Open,2026-12-02,2026-12-07,2026-12-25,5,18,12,7,11,High,55,Simulated from historical procurement dataset
+1011,448,1,Pfeffer - Grant,17,Steel bar 20 mm,north,600,50,20,Open,2026-12-02,2026-12-07,2026-12-09,5,2,17,12,0,Medium,0,Simulated from historical procurement dataset
+1012,255,7,Doyle Group,9,Pallet strapping reel,north,1743,42,39,Open,2026-12-02,2026-12-10,2026-12-11,8,1,14,6,0,Medium,0,Simulated from historical procurement dataset
+1013,251,12,"Erdman, Marks and Heathcote",1,"M6 hex bolts, box of 100",south,1339,6,15,Open,2026-12-02,2026-12-11,2026-12-12,9,1,17,8,0,Medium,0,Simulated from historical procurement dataset
+1014,66,12,"Erdman, Marks and Heathcote",28,Digital caliper,west,320,13,15,Open,2026-12-02,2026-12-10,2026-12-15,8,5,16,8,0,Medium,0,Simulated from historical procurement dataset
+1015,669,1,Pfeffer - Grant,15,LED indicator panel,south,113,77,20,Open,2026-12-02,2026-12-05,2026-12-09,3,4,13,10,0,Medium,0,Simulated from historical procurement dataset
+1016,216,3,Parisian Inc,26,Torque wrench 40 Nm,east,356,12,17,Open,2026-12-02,2026-12-06,2026-12-10,4,4,10,6,0,Medium,0,Simulated from historical procurement dataset
+1017,40,6,"Klocko, Koelpin and Abernathy",8,Stretch film roll,south,806,97,34,Open,2026-12-02,2026-12-09,2026-12-14,7,5,19,12,0,Medium,0,Simulated from historical procurement dataset
+1018,193,10,"Wolf, Rau and Walker",12,"Relay board, 8 channel",west,1758,97,25,Open,2026-12-02,2026-12-10,2026-12-15,8,5,15,7,0,Medium,0,Simulated from historical procurement dataset
+1019,87,6,"Klocko, Koelpin and Abernathy",29,Deburring tool,south,105,6,34,Open,2026-12-02,2026-12-06,2026-12-07,4,1,15,11,0,Medium,0,Simulated from historical procurement dataset
+1020,494,8,Vandervort - Ankunding,22,Degreaser concentrate 5 L,west,354,15,44,Open,2026-12-02,2026-12-08,2026-12-11,6,3,12,6,0,Medium,0,Simulated from historical procurement dataset
+1021,671,10,"Wolf, Rau and Walker",29,Deburring tool,south,1963,6,25,Open,2026-12-02,2026-12-08,2026-12-08,6,0,12,6,0,Low,0,Simulated from historical procurement dataset
+1022,197,7,Doyle Group,30,"Safety knife blades, 100 pack",east,1913,38,39,Open,2026-12-02,2026-12-11,2026-12-11,9,0,18,9,0,Low,0,Simulated from historical procurement dataset
+1023,210,8,Vandervort - Ankunding,24,Thread-locking compound,south,682,24,44,Open,2026-12-02,2026-12-12,2026-12-12,10,0,25,15,0,Low,0,Simulated from historical procurement dataset
+1024,213,10,"Wolf, Rau and Walker",21,Hydraulic oil 20 L,west,755,77,25,Open,2026-12-02,2026-12-10,2026-12-10,8,0,15,7,0,Low,0,Simulated from historical procurement dataset
+1025,739,5,"Grimes, Kshlerin-Wilderman and Bosco",23,Epoxy resin kit,south,417,5,14,Open,2026-12-02,2026-12-10,2026-12-10,8,0,18,10,0,Low,0,Simulated from historical procurement dataset
+1026,276,2,Cruickshank - Christiansen,12,"Relay board, 8 channel",south,544,97,15,Open,2026-12-02,2026-12-08,2026-12-08,6,0,21,15,0,Low,0,Simulated from historical procurement dataset
+1027,121,3,Parisian Inc,8,Stretch film roll,north,257,97,17,Open,2026-12-02,2026-12-09,2026-12-09,7,0,22,15,0,Low,0,Simulated from historical procurement dataset
+1028,293,2,Cruickshank - Christiansen,13,Power supply 24 V,east,861,15,15,Open,2026-12-02,2026-12-06,2026-12-06,4,0,18,14,0,Low,0,Simulated from historical procurement dataset
+1029,140,3,Parisian Inc,5,"Expansion anchors, 50 pack",north,1832,16,17,Open,2026-12-02,2026-12-07,2026-12-07,5,0,18,13,0,Low,0,Simulated from historical procurement dataset
+1030,292,12,"Erdman, Marks and Heathcote",16,Aluminium sheet 2 mm,south,532,72,15,Open,2026-12-02,2026-12-08,2026-12-08,6,0,13,7,0,Low,0,Simulated from historical procurement dataset
