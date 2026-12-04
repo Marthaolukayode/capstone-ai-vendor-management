@@ -31,26 +31,36 @@ These figures demonstrate analytical feasibility, not actual industry rates or l
 
 ## Proposed business response
 
-Combine deterministic procurement calculations with AI-generated explanations and suggested actions. The Round 2 solution will incorporate historical supplier performance, classify purchase order exception severity and provide evidence-based recommendations. Procurement managers retain final approval authority.
+The Round 2 MVP combines deterministic procurement calculations with AI-generated explanations and preventive mitigation recommendations.
 
-Start with one team, ten users and read-only ERP access in a future pilot; no particular ERP is assumed to be installed at OBI. Validate investigation time, severity accuracy, adoption and data quality before scaling. The five-minute net time saving per report is an unvalidated planning target, not a research finding.
+The implemented solution includes proactive monitoring, automatic prioritisation of critical purchase orders, historical supplier performance analysis, alternative supplier assessment and management reporting.
 
-## Planned Primary Research — Round 2
+Procurement managers retain final approval authority.
 
-Following the instructor's feedback, an interview with a procurement professional from OBI is planned to validate the identified business challenges and potential benefits of the proposed AI solution.
+The revised implementation strategy proposes a controlled single-desk pilot, followed by conditional expansion across ten procurement desks. The updated business case assumes a potential net saving of ten minutes per assisted exception, subject to pilot validation.
 
-The interview will focus on:
+See [Strategic implementation plan](../../round2/strategic_plan.md) and [ROI and risk assessment](../../round2/roi_risk_assessment.md).
+
+## Primary Research — Round 2
+
+Following instructor feedback, an anonymised procurement practitioner interview was completed to assess the identified business challenges and potential benefits of the proposed AI solution.
+
+The interview covered:
 
 - Current procurement processes and operational challenges.
 - Identification and prioritisation of delivery exceptions.
-- Average investigation time per delayed purchase order.
+- Average investigation time per procurement exception.
 - Purchase order volumes and manual workload.
 - Existing ERP capabilities and potential functionality gaps.
 - Expected AI benefits, adoption requirements and risks.
 
-The findings will be collected and analysed in Round 2 to refine business requirements, MVP functionality, report volume assumptions and ROI estimates.
+The findings informed the final MVP requirements, proactive risk prioritisation, supplier performance reporting, mitigation recommendations and revised ROI assumptions.
 
-**Status:** Interview feedback pending. No findings or company-specific conclusions are assumed. Responses will be anonymised and documented with the participant's permission. Confidential business information will not be published.
+**Status:** Completed.
+
+The findings represent individual practitioner insights rather than independently verified company-wide operational data. No confidential business information or personal data is published.
+
+See [Expert validation](../../round2/expert_validation.md).
 
 
 

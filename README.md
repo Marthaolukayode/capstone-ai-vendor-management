@@ -10,13 +10,14 @@ The scenario represents a fictional large DIY and home-improvement retailer insp
 
 ## Try the solution
 
-- Streamlit MVP — deployment pending.
-- MVP demonstration video — recording pending.
+- [Watch the final MVP demonstration](https://youtu.be/1Fg0zcGASRs)
+- [Final presentation — PowerPoint and PDF](round2/presentation/)
 - [Tableau Procurement Performance & Supplier Risk Dashboard](https://public.tableau.com/app/profile/martha.olukayode/viz/ProcurementPerformanceSupplierRiskDashboard/ProcurementRiskDashboard)
 - [Round 1 n8n Proof of Concept](https://ac-ft-26-10-05.n8n.irn.hk/form/12468cd5-29d0-4a47-8083-ae8ee6eb6cde)
 
-The hosted n8n POC depends on the school infrastructure and configured service credentials.
+The Streamlit MVP runs locally using the instructions provided below.
 
+The hosted n8n POC depends on the school infrastructure and configured service credentials.
 ## Project evolution
 
 ### Round 1 — Proof of Concept
@@ -177,6 +178,8 @@ Open the local URL displayed in the terminal.
 | `round2/mvp/` | Working Streamlit MVP and supporting evidence |
 | `round2/langsmith/` | MVP evaluation and monitoring |
 | `round2/` | Business, technical and governance documentation |
+| `round2/presentation/` | Final PowerPoint and PDF presentation |
+| `round2/mvp/evidence/` | MVP recording link, screenshots and management reports |
 
 ## Round 2 deliverables
 
@@ -188,6 +191,10 @@ Open the local URL displayed in the terminal.
 - [EU AI Act compliance](round2/eu_ai_act_compliance.md)
 - [GDPR documentation](round2/gdpr_documentation.md)
 - [Strategic plan](round2/strategic_plan.md)
+- [Round 2 overview](round2/README.md)
+- [Final presentation](round2/presentation/)
+- [MVP demonstration recording](round2/mvp/evidence/mvp_demo.md)
+- [LangSmith evaluation review](round2/langsmith/proactive_evaluation_review.md)
 
 ## Limitations and future development
 
@@ -202,4 +209,8 @@ Open the local URL displayed in the terminal.
 - Round 1 POC: Completed.
 - Round 2 MVP: Implemented and locally tested.
 - Business and governance documentation: Completed.
-- Cloud deployment and demonstration recording: Pending.
+- Final capstone presentation: Completed.
+- MVP demonstration recording: Completed and accessible.
+- Cloud deployment: Outside the current submission scope.
+
+The capstone project is completed. Production deployment remains subject to controlled pilot validation, ERP integration and governance approval.

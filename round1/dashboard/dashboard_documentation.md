@@ -70,16 +70,26 @@ The AI Insights section presents static POC evaluation results and recommended a
 
 ## Round 2 Business Validation
 
-An interview with a procurement professional from OBI is planned to explore:
+An anonymised procurement practitioner interview was completed during Round 2 to assess:
 
 - Existing procurement processes and operational challenges.
 - Current approaches to delivery exceptions and supplier risk management.
 - Reporting requirements and decision-making processes.
 - Potential opportunities and barriers to AI adoption.
 
-Interview feedback will be collected and analysed in Round 2 to validate business assumptions, refine dashboard metrics, improve AI recommendations and support MVP development.
+The findings informed the development of the proactive MVP, particularly:
 
-The interview findings are pending. No confidential company information or personal data will be included in the project documentation.
+- Automatic prioritisation of the Top 10 critical purchase orders.
+- Stockout exposure and supplier performance assessment.
+- Alternative supplier analysis and preventive mitigation recommendations.
+- Graphical supplier performance reporting for management.
+- Revised workload, time-saving and ROI assumptions.
+
+The findings represent practitioner insights rather than independently verified company-wide operational data.
+
+No confidential company information or personal data is included.
+
+See [Round 2 Expert Validation](../../round2/expert_validation.md).
 
 ## Limitations
 
@@ -90,7 +100,9 @@ The interview findings are pending. No confidential company information or perso
 - Expected business benefits require pilot validation.
 - The dashboard provides descriptive decision support, while the AI workflow operates as a separate component.
 
-Round 2 will introduce deterministic severity classification, structured output validation and further independent testing of the improved MVP.
+Round 2 introduced deterministic severity classification, structured report validation and regression testing of the improved MVP. Further independent testing and pilot validation are required before production deployment.
+
+See [Round 2 Evaluation Review](../../round2/langsmith/proactive_evaluation_review.md).
 
 ## Evidence and reproducibility
 

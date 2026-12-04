@@ -20,38 +20,48 @@ These findings illustrate the problem in a simulated environment; they do not es
 
 No specific ERP installation or internal OBI process is assumed to be verified.
 
-## 3. Proposed AI solution and system type
+## 3. AI solution and system type
 
-**Proactive AI-Powered Procurement Exception Management and Supplier Risk Assistant**
+**Proactive Procurement Risk and Mitigation Assistant**
 
 A human-in-the-loop decision-support system combining deterministic Python calculations with generative AI explanations and recommendations.
 
-The proposed application will:
+The implemented MVP provides:
 
-- Automatically identify and display up to ten critical purchase orders.
-- Rank orders with positive modelled stockout exposure using stockout days × daily demand, with a deterministic PO ID tie-breaker. This score represents potential units of demand exposed, not confirmed lost sales.
-- Allow managers to select an order and generate a report with one click, without typing a PO number or prompt.
-- Provide historical supplier order counts, late delivery rates, average delays and modelled stockout exposure. Exclude the selected order and later or not-yet-received orders from historical context when simulating an as-of date; disclose insufficient history where applicable.
-- Use predefined prompts and structured output validation to generate evidence-based explanations and proportionate recommendations.
-- Retain human responsibility for procurement decisions.
+- Proactive monitoring of 30 simulated open purchase orders.
+- Automatic identification and prioritisation of the Top 10 critical orders.
+- Deterministic ranking using potential stockout days × daily demand, followed by delay duration and purchase order ID as tie-breakers.
+- One-click AI report generation without entering a purchase order ID or prompt.
+- Historical supplier performance analysis, including order counts, late delivery rates, average delays and preceding 90-day performance where available.
+- Alternative supplier assessment, including indicative delivery lead times and evidence strength.
+- AI-generated preventive mitigation recommendations and draft supplier communications.
+- Automated validation of six required report metrics.
+- Graphical supplier performance reporting and downloadable PDF management reports.
+- Historical procurement performance analysis.
 
-### Proposed exception rules
+The priority score represents potential units of demand exposed, not confirmed lost sales.
+
+### Implemented exception rules
 
 | Severity | Deterministic rule | Management action |
 |---|---|---|
-| High | Calculated stockout days > 0 | Prioritise investigation |
-| Medium | Delay days > 0 and stockout days = 0 | Monitor and investigate as appropriate |
-| Low | No delivery delay and no stockout exposure | Routine monitoring |
+| High | Potential stockout days > 0 | Prioritise investigation and preventive mitigation |
+| Medium | Anticipated delay > 0 and potential stockout days = 0 | Monitor and investigate as appropriate |
+| Low | No anticipated delay and no potential stockout exposure | Routine monitoring |
 
-The default critical list includes High cases only. Medium cases remain accessible through filtering rather than appearing as critical alerts. Additional thresholds require business validation. Invalid or inconsistent data must be flagged rather than silently classified.
+The default critical list includes High cases only. Medium and Low cases remain accessible through filtering.
+
+Additional business thresholds and comprehensive invalid-input validation require further development before production deployment.
 
 ### Technology
 
-Python/Pandas for deterministic business logic; LangGraph for AI workflow orchestration; Streamlit for the management interface; OpenAI LLM for explanations and recommendations; LangSmith for monitoring and evaluation; Tableau for management reporting.
+Python/Pandas for deterministic business logic; LangGraph for AI workflow orchestration; GPT-4o-mini for explanations and recommendations; Streamlit for the management interface; LangSmith for monitoring and evaluation; Tableau, Plotly and Matplotlib for visualisation; ReportLab for PDF management reports.
 
-The existing Round 1 n8n POC remains unchanged and serves as the foundation for the MVP.
+The original Round 1 n8n POC is retained as the foundation for the MVP.
 
-The MVP simulates proactive exception management using historical records. It does not predict future delays or establish current inventory availability.
+The proactive workspace uses synthetic open purchase orders derived from historical records. It does not predict future delays or establish current inventory availability.
+
+All operational procurement decisions remain subject to human approval.
 
 ## 4. Stakeholders and interests
 
@@ -67,17 +77,30 @@ The MVP simulates proactive exception management using historical records. It do
 
 ## 5. Measurable success criteria
 
-| KPI | Proposed target | Validation method |
+| KPI | Target | Validation method |
 |---|---|---|
-| Deterministic severity and numerical accuracy | 100% agreement with independently checked reference calculations | Fresh test cases, including boundary and invalid-input cases |
-| Critical-order ranking | 100% agreement with independently calculated ranking rules | Compare displayed list against reference ranking |
-| Recommendation quality | At least 90% of reviewed reports meet a predefined relevance, grounding and actionability rubric | Human review of fresh cases |
-| Unsupported factual claims | Zero in the reviewed test sample | Compare report claims against supplied evidence |
-| Report generation latency | Median ≤15 seconds in the MVP test environment | LangSmith/application timing |
-| Investigation time | At least five minutes net time saved per report | Timed comparison with existing process during pilot |
-| Usability | Managers can select a critical order and generate a report without entering an ID or prompt | End-to-end usability test |
+| Deterministic severity and numerical accuracy | 100% | Independent reference calculations and boundary tests |
+| Critical-order ranking | 100% agreement with ranking rules | Comparison against reference calculations |
+| Recommendation quality | At least 90% actionable, relevant and grounded recommendations | Human review of fresh cases |
+| Unsupported critical factual claims | Zero | Comparison against supplied evidence |
+| Report generation latency | Median ≤15 seconds | LangSmith and application timing |
+| Investigation time | At least 10 minutes net saving per assisted exception | Timed pilot comparison |
+| User adoption | At least 80% of eligible cases | Pilot usage monitoring |
+| Human oversight | 100% human approval before operational actions | Approval and audit records |
 
-Targets are proposed acceptance criteria, not achieved results. The five-minute saving and anticipated usage must be validated before financial benefits are treated as credible.
+### MVP evaluation results
+
+- Six deterministic business logic tests passed.
+- Six V2 regression cases completed successfully.
+- 36/36 required numerical and categorical validation checks passed.
+- Average V2 execution time: 9.81 seconds.
+- Qualitative evaluation identified remaining limitations requiring human oversight.
+
+These results apply to the tested workflow version and do not establish complete narrative accuracy or production readiness. Subsequent minor prompt refinements were not subjected to the full regression evaluation.
+
+The operational and financial targets remain subject to pilot validation.
+
+See [MVP evaluation review](langsmith/proactive_evaluation_review.md) and [Strategic implementation plan](strategic_plan.md).
 
 ## 6. Out-of-scope boundaries
 
@@ -96,4 +119,15 @@ Round 1 established a working n8n POC, Tableau dashboard and LangSmith evaluatio
 
 PO147 was incorrectly classified as Low rather than Medium despite a one-day delay and zero modelled stockout days. Round 2 addresses this by moving severity classification into deterministic Python logic and evaluating the AI primarily on grounded explanations and recommendation quality.
 
-The solution evolves from reactive single-order analysis to proactive prioritisation, one-click reporting and historical supplier context. The procurement interview is pending and will inform thresholds, operational assumptions, adoption scenarios and the business case.
+The solution evolved from reactive single-order analysis into proactive risk prioritisation, one-click reporting, historical supplier intelligence, alternative supplier assessment and preventive mitigation recommendations.
+
+The anonymised procurement practitioner interview was completed and informed the final MVP functionality, management reporting requirements, workload assumptions and revised business case.
+
+The MVP was implemented, locally tested and demonstrated during the final capstone presentation.
+
+Supporting evidence:
+
+- [Expert validation](expert_validation.md)
+- [MVP documentation](mvp_documentation.md)
+- [MVP demonstration recording](mvp/evidence/mvp_demo.md)
+- [ROI and risk assessment](roi_risk_assessment.md)

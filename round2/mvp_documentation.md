@@ -45,7 +45,7 @@ python -m pip install -r requirements.txt
 ```
 Create a local `.env` using `.env.example`. Configure `OPENAI_API_KEY`; for evaluation tracing configure `LANGSMITH_API_KEY`, `LANGSMITH_TRACING=true` and `LANGSMITH_ENDPOINT=https://eu.api.smith.langchain.com`. Do not commit credentials. Avoid setting the Round 1 agent ID/environment simultaneously with the Round 2 tracing project.
 
-Dependencies include pandas, python-dotenv, langchain-openai, langgraph, langsmith, streamlit, plotly, reportlab and matplotlib. Ensure the root requirements file includes these before submission. The configured OpenAI model must be accessible to the user's API project.
+Dependencies include pandas, python-dotenv, langchain-openai, langgraph, langsmith, streamlit, plotly, reportlab and matplotlib. All required dependencies are listed in the root requirements.txt file. The MVP was successfully tested locally using Python 3.11.4.
 
 ```powershell
 python -m streamlit run round2/mvp/app.py
@@ -63,6 +63,7 @@ Run business-logic tests with `python round2/mvp/test_procurement.py`. Six initi
 | Reports passing metric validation | Not implemented | 6/6 |
 
 V2 strengthens the prompt and adds a deterministic validation node checking six labelled risk metrics. Failed checks append a warning rather than block the report. Five of six baseline weakness categories were resolved in the same six-case regression sample. This is not independent expert validation or evidence of production-level accuracy. See [evaluation review](langsmith/proactive_evaluation_review.md) for residual errors and methodology.
+Subsequent minor prompt refinements addressed the distinction between potential stockout duration and stockout onset. These refinements were not subjected to the full regression evaluation. The reported evaluation results therefore refer to the tested V2 workflow.
 
 ## 7. Governance and limitations
 The MVP is advisory and uses synthetic data only. Procurement staff must verify recommendations, supplier capacity, contractual terms and any proposed communications before acting. No automated order changes, supplier selection or messages are executed. The validator does not guarantee semantic accuracy: unit comparisons, stockout explanations and alternative supplier figures can still be incorrect. Recent supplier evidence is unavailable in the simulated open-order sample because the historical dataset predates the simulation. No live inventory, demand forecast, promotion, ERP integration or financial loss validation is provided. Production deployment requires unseen-case testing, stronger deterministic report generation, access controls and a controlled pilot.
@@ -75,4 +76,16 @@ The MVP is advisory and uses synthetic data only. Procurement staff must verify 
 - LangSmith projects: `procurement-proactive-mvp` (baseline) and `procurement-proactive-mvp-v2` (regression).
 - [Round 1 POC documentation](poc_documentation.md) and [use case definition](use_case_definition.md).
 
-The final live MVP demonstration and backup recording are separate presentation deliverables. The complete repository installation and final UI regression test should be verified before submission.
+## 9. Final demonstration and submission status
+
+The MVP was implemented, locally tested and demonstrated during the final capstone presentation on 4 December 2026.
+
+- [Final MVP demonstration recording](https://youtu.be/1Fg0zcGASRs)
+- [Demonstration documentation](mvp/evidence/mvp_demo.md)
+- [Final presentation — PowerPoint and PDF](presentation/)
+
+The recording is accessible via an unlisted YouTube link.
+
+The application runs locally using Streamlit. Cloud deployment is outside the current submission scope. Installation in a separate clean environment has not been independently verified.
+
+MVP development, documentation, evaluation and presentation are completed.
